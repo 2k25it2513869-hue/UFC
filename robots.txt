@@ -1,0 +1,9 @@
+# UFC FITNESS robots policy
+User-agent: *
+Allow: /
+
+# Keep crawlers out of anything that is not a public page.
+Disallow: /404
+Disallow: /*?plan=
+
+Sitemap: https://www.ufcfitness.in/sitemap.xml
