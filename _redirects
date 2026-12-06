@@ -1,0 +1,3 @@
+# Netlify: send all unknown paths to the SPA shell so client-side routing works.
+# Static files (sitemap.xml, robots.txt, images) are served before this rule applies.
+/*    /index.html   200
